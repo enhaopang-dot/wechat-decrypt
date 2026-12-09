@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif">
+  <rect width="1200" height="420" fill="#ffffff"/>
+
+  <text x="40" y="52" font-size="22" font-weight="600" fill="#0f172a">工作流：从密钥到可检索的聊天库</text>
+  <text x="40" y="82" font-size="14" fill="#64748b">四个脚本按顺序执行，每一步的产物都留在本机。</text>
+
+  <!-- 步骤 1 -->
+  <rect x="40" y="120" width="240" height="150" rx="12" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="60" y="158" font-size="17" font-weight="600" fill="#0f172a">1  提取密钥</text>
+  <text x="60" y="186" font-size="13" font-family="'JetBrains Mono','Consolas',monospace" fill="#2563eb">find_all_keys.py</text>
+  <text x="60" y="216" font-size="13" fill="#475569">从运行中的微信进程内存</text>
+  <text x="60" y="238" font-size="13" fill="#475569">扫描解密密钥，写入本机</text>
+
+  <!-- 步骤 2 -->
+  <rect x="330" y="120" width="240" height="150" rx="12" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="350" y="158" font-size="17" font-weight="600" fill="#0f172a">2  解密数据库</text>
+  <text x="350" y="186" font-size="13" font-family="'JetBrains Mono','Consolas',monospace" fill="#2563eb">decrypt_db.py</text>
+  <text x="350" y="216" font-size="13" fill="#475569">批量解密各分库，输出</text>
+  <text x="350" y="238" font-size="13" fill="#475569">可直接查询的 SQLite</text>
+
+  <!-- 步骤 3 -->
+  <rect x="620" y="120" width="240" height="150" rx="12" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="640" y="158" font-size="17" font-weight="600" fill="#0f172a">3  导出与分析</text>
+  <text x="640" y="186" font-size="13" font-family="'JetBrains Mono','Consolas',monospace" fill="#2563eb">export_all_chats.py</text>
+  <text x="640" y="216" font-size="13" fill="#475569">按会话导出文本、图片、</text>
+  <text x="640" y="238" font-size="13" fill="#475569">语音、文件、朋友圈</text>
+
+  <!-- 步骤 4 -->
+  <rect x="910" y="120" width="240" height="150" rx="12" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="930" y="158" font-size="17" font-weight="600" fill="#0f172a">4  接入 AI Agent</text>
+  <text x="930" y="186" font-size="13" font-family="'JetBrains Mono','Consolas',monospace" fill="#2563eb">mcp_server.py</text>
+  <text x="930" y="216" font-size="13" fill="#475569">以 MCP 检索接口暴露给</text>
+  <text x="930" y="238" font-size="13" fill="#475569">Claude、Codex 等 Agent</text>
+
+  <!-- 箭头 -->
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="7" refY="5" orient="auto">
+      <path d="M0,1 L8,5 L0,9 z" fill="#94a3b8"/>
+    </marker>
+  </defs>
+  <line x1="282" y1="195" x2="324" y2="195" stroke="#94a3b8" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="572" y1="195" x2="614" y2="195" stroke="#94a3b8" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="862" y1="195" x2="904" y2="195" stroke="#94a3b8" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- 说明条 -->
+  <rect x="40" y="310" width="1110" height="70" rx="12" fill="#f0f9ff" stroke="#bae6fd"/>
+  <text x="64" y="342" font-size="14" font-weight="600" fill="#0369a1">全部在本机完成</text>
+  <text x="64" y="366" font-size="13" fill="#0c4a6e">密钥与聊天数据只在本地生成与存放，不进仓库、不外传；工具不对他人数据做任何处理。</text>
+</svg>

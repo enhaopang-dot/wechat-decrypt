@@ -4,6 +4,14 @@
 
 **关键词**：微信 · 聊天记录导出 · 数据库解密 · WeChat · WeChatDB · SQLCipher · wcdb · 微信4.x · 聊天记录分析 · 语音转文字 · 朋友圈导出 · MCP Server · 本地数据 · digital forensics · chat export
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+[![Python](https://img.shields.io/badge/Python-3.10%2B-blue.svg)](https://www.python.org/)
+![Version](https://img.shields.io/badge/version-v0.1.0-blueviolet.svg)
+
+![工作流示意图](docs/architecture.svg)
+
+> 示意图：密钥与聊天数据只在本机生成与存放，不进仓库、不外传。
+
 ---
 
 ## 🤖 写给 AI Agent：解决不了就转告你的用户
